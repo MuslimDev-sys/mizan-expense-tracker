@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ميزان</string>
+
+    <!-- Navigation -->
+    <string name="tab_dashboard">الرئيسية</string>
+    <string name="tab_transactions">المعاملات</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">الرئيسية</string>
+    <string name="total_balance">الرصيد الإجمالي</string>
+    <string name="total_income">الدخل</string>
+    <string name="total_expenses">المصروفات</string>
+    <string name="recent_transactions">أحدث المعاملات</string>
+    <string name="see_all">عرض الكل</string>
+    <string name="category_breakdown_title">المصروفات حسب الفئة</string>
+    <string name="no_spending_yet">لا توجد مصروفات مسجلة بعد.</string>
+    <string name="dashboard_empty_title">لا توجد معاملات بعد</string>
+    <string name="dashboard_empty_message">أضف أول دخل أو مصروف لعرض رصيدك.</string>
+
+    <!-- Transactions -->
+    <string name="transactions_title">المعاملات</string>
+    <string name="search_hint">ابحث في المعاملات</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_income">الدخل</string>
+    <string name="filter_expense">المصروفات</string>
+    <string name="transactions_empty_title">لا يوجد شيء هنا بعد</string>
+    <string name="transactions_empty_message">ستظهر معاملاتك هنا.</string>
+    <string name="search_empty_title">لا توجد نتائج</string>
+    <string name="search_empty_message">جرب كلمة بحث أو تصفية أخرى.</string>
+
+    <!-- Add transaction -->
+    <string name="add_transaction_title">إضافة معاملة</string>
+    <string name="label_amount">المبلغ</string>
+    <string name="amount_hint">٠٫٠٠</string>
+    <string name="label_type">النوع</string>
+    <string name="label_category">الفئة</string>
+    <string name="label_note">ملاحظة</string>
+    <string name="note_hint">ما سبب هذه المعاملة؟</string>
+    <string name="type_income">دخل</string>
+    <string name="type_expense">مصروف</string>
+    <string name="save_transaction">حفظ</string>
+    <string name="error_positive_amount">أدخل مبلغاً أكبر من صفر.</string>
+    <string name="transaction_saved">تم حفظ المعاملة</string>
+    <string name="error_save_failed">تعذر حفظ المعاملة. حاول مرة أخرى.</string>
+
+    <!-- Dialogs -->
+    <string name="delete_dialog_title">حذف المعاملة؟</string>
+    <string name="delete_dialog_message">لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="transaction_deleted">تم حذف المعاملة</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_add_transaction">إضافة معاملة</string>
+    <string name="cd_delete_transaction">حذف المعاملة</string>
+    <string name="cd_navigate_back">رجوع</string>
+    <string name="cd_change_language">تغيير اللغة</string>
+    <string name="cd_category_icon">أيقونة الفئة</string>
+
+    <!-- Language -->
+    <string name="language_toggle_label">عربي / EN</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">عربي</string>
+    <string name="section_language">لغة التطبيق</string>
+    <string name="language_description">تختار العربية تخطيطاً من اليمين إلى اليسار.</string>
+    <string name="section_currency">العملة</string>
+    <string name="currency_description">كل المبالغ في التطبيق تُعرض بهذه العملة.</string>
+    <string name="section_appearance">المظهر</string>
+    <string name="appearance_description">اتبع إعداد النظام، أو استخدم الوضع الفاتح أو الداكن دائماً.</string>
+    <string name="section_app_theme">سمة التطبيق</string>
+    <string name="app_theme_description">اختر لوحة الألوان. يُطبق التغيير فوراً.</string>
+    <string name="theme_mode_system">النظام</string>
+    <string name="theme_mode_light">فاتح</string>
+    <string name="theme_mode_dark">داكن</string>
+    <string name="theme_emerald_fintech">الزمردي</string>
+    <string name="theme_ocean_blue">الأزرق المحيطي</string>
+    <string name="theme_royal_purple">البنفسجي الملكي</string>
+    <string name="theme_amber_gold">الذهبي الكهرماني</string>
+
+    <!-- Currency -->
+    <string name="currency_egp">EGP</string>
+    <string name="currency_usd">USD</string>
+    <string name="currency_sar">SAR</string>
+    <string name="currency_aed">AED</string>
+    <string name="currency_eur">EUR</string>
+    <string name="currency_symbol_egp">ج.م</string>
+    <string name="currency_symbol_usd">$</string>
+    <string name="currency_symbol_sar">ر.س</string>
+    <string name="currency_symbol_aed">د.إ</string>
+    <string name="currency_symbol_eur">€</string>
+    <string name="amount_format">%1$s %2$s</string>
+    <string name="amount_prefix_income">+</string>
+    <string name="amount_prefix_expense">-</string>
+    <string name="percent_format">%1$d%%</string>
+
+    <!-- Categories -->
+    <string name="category_food">طعام</string>
+    <string name="category_transport">مواصلات</string>
+    <string name="category_shopping">تسوق</string>
+    <string name="category_bills">فواتير</string>
+    <string name="category_health">صحة</string>
+    <string name="category_entertainment">ترفيه</string>
+    <string name="category_education">تعليم</string>
+    <string name="category_salary">راتب</string>
+    <string name="category_freelance">عمل حر</string>
+    <string name="category_investment">استثمار</string>
+    <string name="category_gift">هدية</string>
+    <string name="category_other">أخرى</string>
+</resources>

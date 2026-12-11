@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mizan</string>
+
+    <!-- Navigation -->
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_transactions">Transactions</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="total_balance">Total Balance</string>
+    <string name="total_income">Income</string>
+    <string name="total_expenses">Expenses</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="see_all">See all</string>
+    <string name="category_breakdown_title">Spending by Category</string>
+    <string name="no_spending_yet">No expenses recorded yet.</string>
+    <string name="dashboard_empty_title">No transactions yet</string>
+    <string name="dashboard_empty_message">Add your first income or expense to see your balance.</string>
+
+    <!-- Transactions -->
+    <string name="transactions_title">Transactions</string>
+    <string name="search_hint">Search transactions</string>
+    <string name="filter_all">All</string>
+    <string name="filter_income">Income</string>
+    <string name="filter_expense">Expense</string>
+    <string name="transactions_empty_title">Nothing here yet</string>
+    <string name="transactions_empty_message">Your transactions will appear here.</string>
+    <string name="search_empty_title">No results</string>
+    <string name="search_empty_message">Try a different search word or filter.</string>
+
+    <!-- Add transaction -->
+    <string name="add_transaction_title">Add Transaction</string>
+    <string name="label_amount">Amount</string>
+    <string name="amount_hint">0.00</string>
+    <string name="label_type">Type</string>
+    <string name="label_category">Category</string>
+    <string name="label_note">Note</string>
+    <string name="note_hint">What was this for?</string>
+    <string name="type_income">Income</string>
+    <string name="type_expense">Expense</string>
+    <string name="save_transaction">Save</string>
+    <string name="error_positive_amount">Enter an amount greater than zero.</string>
+    <string name="transaction_saved">Transaction saved</string>
+    <string name="error_save_failed">Could not save the transaction. Try again.</string>
+
+    <!-- Dialogs -->
+    <string name="delete_dialog_title">Delete transaction?</string>
+    <string name="delete_dialog_message">This action cannot be undone.</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="transaction_deleted">Transaction deleted</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_add_transaction">Add transaction</string>
+    <string name="cd_delete_transaction">Delete transaction</string>
+    <string name="cd_navigate_back">Go back</string>
+    <string name="cd_change_language">Change language</string>
+    <string name="cd_category_icon">Category icon</string>
+
+    <!-- Language -->
+    <string name="language_toggle_label">EN / عربي</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">عربي</string>
+    <string name="section_language">App language</string>
+    <string name="language_description">Arabic switches the whole layout to right to left.</string>
+    <string name="section_currency">Currency</string>
+    <string name="currency_description">Every amount in the app uses this currency.</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="appearance_description">Follow the system, or always use light or dark.</string>
+    <string name="section_app_theme">App theme</string>
+    <string name="app_theme_description">Pick a color palette. The change applies at once.</string>
+    <string name="theme_mode_system">System</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="theme_emerald_fintech">Emerald</string>
+    <string name="theme_ocean_blue">Ocean Blue</string>
+    <string name="theme_royal_purple">Royal Purple</string>
+    <string name="theme_amber_gold">Amber Gold</string>
+
+    <!-- Currency -->
+    <string name="currency_egp">EGP</string>
+    <string name="currency_usd">USD</string>
+    <string name="currency_sar">SAR</string>
+    <string name="currency_aed">AED</string>
+    <string name="currency_eur">EUR</string>
+    <string name="currency_symbol_egp">E£</string>
+    <string name="currency_symbol_usd">$</string>
+    <string name="currency_symbol_sar">SAR</string>
+    <string name="currency_symbol_aed">AED</string>
+    <string name="currency_symbol_eur">€</string>
+    <string name="amount_format">%1$s %2$s</string>
+    <string name="amount_prefix_income">+</string>
+    <string name="amount_prefix_expense">-</string>
+    <string name="percent_format">%1$d%%</string>
+
+    <!-- Categories -->
+    <string name="category_food">Food</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_shopping">Shopping</string>
+    <string name="category_bills">Bills</string>
+    <string name="category_health">Health</string>
+    <string name="category_entertainment">Entertainment</string>
+    <string name="category_education">Education</string>
+    <string name="category_salary">Salary</string>
+    <string name="category_freelance">Freelance</string>
+    <string name="category_investment">Investment</string>
+    <string name="category_gift">Gift</string>
+    <string name="category_other">Other</string>
+</resources>
